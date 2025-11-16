@@ -1,0 +1,20 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "C/C++: cl.exe build active file",
+            "command": "cl.exe",
+            "args": [
+                "/Zi",
+                "/Fe${fileDirname}\\out\\main.exe",
+                "/Fo${fileDirname}\\out\\",
+                "/Fd${fileDirname}\\out\\main.pdb",
+                "${fileDirname}\\main.cpp",
+            ],
+            "group": {
+                "isDefault": true
+            }
+        }
+    ]
+}
